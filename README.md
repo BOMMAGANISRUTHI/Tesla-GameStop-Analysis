@@ -1,0 +1,2 @@
+# Tesla-GameStop-Analysis
+Tesla_GameStop_Stock_Revenue_Analysis_Clean.ipynb
